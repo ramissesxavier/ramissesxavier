@@ -64,12 +64,12 @@ Sempre gostei de jogos e foi uma das motivações de me aproximar da tecnologia.
   <img
     alt="Estatísticas do GitHub"
     height="220"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ramissesxavier&theme=blue_navy"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ramissesxavier&theme=tokyonight"
   />
   <img
     alt="Tecnologias"
     height="220"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ramissesxavier&theme=blue_navy"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ramissesxavier&theme=tokyonight"
   />
 </p>
 
@@ -85,7 +85,7 @@ Sempre gostei de jogos e foi uma das motivações de me aproximar da tecnologia.
 <p align="center">
   <img
     alt="Linguagem mais commitada"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ramissesxavier&theme=midnight_purple"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ramissesxavier&theme=tokyonight"
   />
 </p>
 
