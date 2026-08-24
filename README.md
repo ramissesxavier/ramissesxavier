@@ -74,15 +74,3 @@ sempre gostei de jogos e foi uma das motivações de me aproximar da tcnologia.
     width="49%"
     src="https://github-stats-extended.vercel.app/api/top-langs/?username=ramissesxavier&layout=compact&custom_title=Tecnologias&langs_count=9&hide_border=true&bg_color=0d1117&title_color=ff6b6b&text_color=c9d1d9"
   />
-</p>
-
-<!-- Pacman -->
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ramissesxavier/ramissesxavier/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ramissesxavier/ramissesxavier/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/ramissesxavier/ramissesxavier/output/pacman-contribution-graph.svg">
-</picture>
-</p>
-
----
