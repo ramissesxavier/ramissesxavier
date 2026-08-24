@@ -1,9 +1,10 @@
 # 👩🏻‍💻 Ramissés Júnior
-**`Estudante`**
 
-Olá me chamo Ramissés Júnior, tenho 23 anos e sou natural de São Paulo.     
-Tenho o ensino médio concluído e atualmente sou estudante de Engenharia de Software pela UMC.
-Sempre gostei de jogos e foi uma das motivações de me aproximar da tecnologia.
+**`Estudante `**
+
+Olá me chamo Ramissés Júinor tenho 23 anos e sou natural de São paulo.     
+Tenho o ensino médio concluído e atualmente sou estudante de Egenharia de softaware pela UMC.
+sempre gostei de jogos e foi uma das motivações de me aproximar da tcnologia.
 
 <a href="https://github.com/ramissesxavier?tab=repositories">
     <img
@@ -11,14 +12,12 @@ Sempre gostei de jogos e foi uma das motivações de me aproximar da tecnologia.
         alt="Repositórios"
         title="Meus Repositórios"
     />
-</a>
 <a href="https://github.com/ramissesxavier?tab=followers">
     <img
         alt="Seguidores"
         title="Me siga no GitHub"
         src="https://custom-icon-badges.demolab.com/github/followers/ramissesxavier?style=for-the-badge&logo=github&logoColor=white&label=SEGUIDORES&labelColor=0d1117&color=21262d"
     />
-</a>
 <a href="https://www.linkedin.com/in/ramiss%C3%A9s-j%C3%BAnior-9a795022b/" target="_blank">
     <img
         alt="LinkedIn"
@@ -29,7 +28,10 @@ Sempre gostei de jogos e foi uma das motivações de me aproximar da tecnologia.
 
 ---
 
+
 ### 🤖 Linguagens e Tecnologias
+
+
 <img 
     align="left" 
     alt="Python" 
@@ -54,29 +56,26 @@ Sempre gostei de jogos e foi uma das motivações de me aproximar da tecnologia.
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" 
 />
+
+
 <br clear="left"/>
 
 ---
-
 ### 📊 Estatísticas
 
-
 <p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=Larissakich&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
+  <img
+    align="left"
+    alt="GitHub Stats"
+    width="50%"
+    style="padding-right: 10px;"
+    src="https://github-stats-extended.vercel.app/api?username=ramissesxavier&show_icons=true&include_all_commits=true&locale=pt-br&hide_border=true&bg_color=0d1117&title_color=ff6b6b&icon_color=ff6b6b&text_color=c9d1d9"
   />
-
-<img 
-</p>
 
   <img
-    alt="Linguagem mais commitada"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ramissesxavier&theme=midnight_purple"
+    align="left"
+    alt="GitHub Stats"
+    width="48%"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=ramissesxavier&layout=compact&custom_title=Tecnologias&langs_count=9&hide_border=true&bg_color=0d1117&title_color=ff6b6b&text_color=c9d1d9"
   />
 </p>
-
----
