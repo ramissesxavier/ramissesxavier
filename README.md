@@ -64,12 +64,12 @@ Sempre gostei de jogos e foi uma das motivações de me aproximar da tecnologia.
   <img
     alt="Estatísticas do GitHub"
     height="220"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ramissesxavier&theme=dracula"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ramissesxavier&theme=blue_navy"
   />
   <img
     alt="Tecnologias"
     height="220"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ramissesxavier&theme=gruvbox"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ramissesxavier&theme=blue_navy"
   />
 </p>
 
