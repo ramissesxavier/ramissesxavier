@@ -1,16 +1,82 @@
-## Hi there 👋
+# 👩🏻‍💻 Ramissés Júnior
 
-<!--
-**ramissesxavier/ramissesxavier** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**`Estudante `**
 
-Here are some ideas to get you started:
+Olá me chamo Ramissés Júinor tenho 23 anos e sou natural de São paulo.     
+Tenho o ensino médio concluído e atualmente sou estudante de Egenharia de softaware pela UMC.
+sempre gostei de jogos e foi uma das motivações de me aproximar da tcnologia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/ramissesxavier?tab=repositories">
+    <img
+        src="https://custom-icon-badges.demolab.com/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Framissesxavier&query=%24.public_repos&label=REPOSIT%C3%93RIOS&style=for-the-badge&logo=repo&logoColor=white&labelColor=14532d&color=16a34a"
+        alt="Repositórios"
+        title="Meus Repositórios"
+    />
+<a href="https://github.com/ramissesxavier?tab=followers">
+    <img
+        alt="Seguidores"
+        title="Me siga no GitHub"
+        src="https://custom-icon-badges.demolab.com/github/followers/ramissesxavier?style=for-the-badge&logo=github&logoColor=white&label=SEGUIDORES&labelColor=0d1117&color=21262d"
+    />
+<a href="https://www.linkedin.com/in/ramiss%C3%A9s-j%C3%BAnior-9a795022b/" target="_blank">
+    <img
+        alt="LinkedIn"
+        title="Meu LinkedIn"
+        src="https://img.shields.io/badge/-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
+    />
+</a>
+
+---
+
+
+### 🤖 Linguagens e Tecnologias
+
+
+<img 
+    align="left" 
+    alt="Python" 
+    title="Python"
+    width="80px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Mysql" 
+    title="Mysql"
+    width="80px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg"
+/>
+<img 
+    align="left" 
+    alt="Linux" 
+    title="Linux"
+    width="80px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" 
+/>
+
+
+<br clear="left"/>
+
+---
+### 📊 Estatísticas
+
+<p>
+  <img
+    align="left"
+    alt="GitHub Stats"
+    height="200"
+    style="padding-right: 10px;"
+    src="https://github-readme-stats.vercel.app/api?username=ramissesxavier&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
+  />
+
+  <img
+    align="left"
+    alt="GitHub Stats"
+    height="200"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramissesxavier&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9"
+  />
+</p>
+
