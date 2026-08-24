@@ -60,29 +60,24 @@ Sempre gostei de jogos e foi uma das motivações de me aproximar da tecnologia.
 
 ### 📊 Estatísticas
 
-<p align="center">
-  <img
-    alt="Estatísticas do GitHub"
-    height="200"
-    src="https://github-readme-stats.vercel.app/api?username=ramissesxavier&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
+<p>
+  <img 
+    align="left" 
+    alt="GitHub Stats" 
+    height="200" 
+    style="padding-right: 10px;" 
+    src="https://github-readme-stats.vercel.app/api?username=Larissakich&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
   />
-  <img
-    alt="Tecnologias"
-    height="200"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramissesxavier&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9"
+
+<img 
+      align="left" 
+      alt="GitHub Stats" 
+      height="200" 
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=larissakich&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
   />
+
 </p>
 
-<!-- Pacman -->
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ramissesxavier/ramissesxavier/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ramissesxavier/ramissesxavier/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/ramissesxavier/ramissesxavier/output/pacman-contribution-graph.svg">
-</picture>
-</p>
-
-<p align="center">
   <img
     alt="Linguagem mais commitada"
     src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ramissesxavier&theme=midnight_purple"
