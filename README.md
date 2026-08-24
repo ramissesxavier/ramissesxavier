@@ -12,12 +12,14 @@ sempre gostei de jogos e foi uma das motivações de me aproximar da tcnologia.
         alt="Repositórios"
         title="Meus Repositórios"
     />
+</a>
 <a href="https://github.com/ramissesxavier?tab=followers">
     <img
         alt="Seguidores"
         title="Me siga no GitHub"
         src="https://custom-icon-badges.demolab.com/github/followers/ramissesxavier?style=for-the-badge&logo=github&logoColor=white&label=SEGUIDORES&labelColor=0d1117&color=21262d"
     />
+</a>
 <a href="https://www.linkedin.com/in/ramiss%C3%A9s-j%C3%BAnior-9a795022b/" target="_blank">
     <img
         alt="LinkedIn"
@@ -28,9 +30,7 @@ sempre gostei de jogos e foi uma das motivações de me aproximar da tcnologia.
 
 ---
 
-
 ### 🤖 Linguagens e Tecnologias
-
 
 <img 
     align="left" 
@@ -57,25 +57,32 @@ sempre gostei de jogos e foi uma das motivações de me aproximar da tcnologia.
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" 
 />
 
-
 <br clear="left"/>
 
 ---
+
 ### 📊 Estatísticas
 
-<p>
+<p align="center">
   <img
-    align="left"
     alt="GitHub Stats"
-    width="200%"
-    style="padding-right: 10px;"
+    width="49%"
     src="https://github-stats-extended.vercel.app/api?username=ramissesxavier&show_icons=true&include_all_commits=true&locale=pt-br&hide_border=true&bg_color=0d1117&title_color=ff6b6b&icon_color=ff6b6b&text_color=c9d1d9"
   />
-
   <img
-    align="left"
-    alt="GitHub Stats"
-    width="48%"
+    alt="Tecnologias"
+    width="49%"
     src="https://github-stats-extended.vercel.app/api/top-langs/?username=ramissesxavier&layout=compact&custom_title=Tecnologias&langs_count=9&hide_border=true&bg_color=0d1117&title_color=ff6b6b&text_color=c9d1d9"
   />
 </p>
+
+<!-- Pacman -->
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ramissesxavier/ramissesxavier/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ramissesxavier/ramissesxavier/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/ramissesxavier/ramissesxavier/output/pacman-contribution-graph.svg">
+</picture>
+</p>
+
+---
