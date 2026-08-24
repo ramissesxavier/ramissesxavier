@@ -67,16 +67,15 @@ sempre gostei de jogos e foi uma das motivações de me aproximar da tcnologia.
   <img
     align="left"
     alt="GitHub Stats"
-    height="200"
+    width="50%"
     style="padding-right: 10px;"
-    src="https://github-readme-stats.vercel.app/api?username=ramissesxavier&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
+    src="https://github-stats-extended.vercel.app/api?username=ramissesxavier&show_icons=true&include_all_commits=true&locale=pt-br&hide_border=true&bg_color=0d1117&title_color=ff6b6b&icon_color=ff6b6b&text_color=c9d1d9"
   />
 
   <img
     align="left"
     alt="GitHub Stats"
-    height="200"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramissesxavier&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9"
+    width="48%"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=ramissesxavier&layout=compact&custom_title=Tecnologias&langs_count=9&hide_border=true&bg_color=0d1117&title_color=ff6b6b&text_color=c9d1d9"
   />
 </p>
-
