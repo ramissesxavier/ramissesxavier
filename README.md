@@ -30,7 +30,6 @@ Sempre gostei de jogos e foi uma das motivações de me aproximar da tecnologia.
 ---
 
 ### 🤖 Linguagens e Tecnologias
-
 <img 
     align="left" 
     alt="Python" 
@@ -63,23 +62,31 @@ Sempre gostei de jogos e foi uma das motivações de me aproximar da tecnologia.
 
 <p align="center">
   <img
-    alt="GitHub Stats"
-    height="200"
-    width="49%"
-    src="https://github-stats-extended.vercel.app/api?username=ramissesxavier&show_icons=true&include_all_commits=true&locale=pt-br&hide_border=true&bg_color=0d1117&title_color=ff6b6b&icon_color=ff6b6b&text_color=c9d1d9"
+    alt="Estatísticas do GitHub"
+    height="220"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ramissesxavier&theme=dracula"
+  />
+  <img
+    alt="Tecnologias"
+    height="220"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ramissesxavier&theme=gruvbox"
   />
 </p>
 
 <!-- Pacman -->
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ramissesxavier/ramissesxavier/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ramissesxavier/ramissesxavier/output/pacman-contribution-graph.svg">
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/ramissesxavier/ramissesxavier/output/pacman-contribution-graph.svg">
 </picture>
+</p>
 
-<br />
-
-| ![Stats Profile](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ramissesxavier&theme=midnight_purple) | ![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ramissesxavier&theme=midnight_purple) | ![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ramissesxavier&theme=midnight_purple) |
-| :-: | :-: | :-: |
+<p align="center">
+  <img
+    alt="Linguagem mais commitada"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ramissesxavier&theme=midnight_purple"
+  />
+</p>
 
 ---
