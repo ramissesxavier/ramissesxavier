@@ -66,6 +66,21 @@ Sempre gostei de jogos e foi uma das motivações de me aproximar da tecnologia.
     width="49%"
     src="https://github-stats-extended.vercel.app/api?username=ramissesxavier&show_icons=true&include_all_commits=true&locale=pt-br&hide_border=true&bg_color=0d1117&title_color=ff6b6b&icon_color=ff6b6b&text_color=c9d1d9"
   />
+    <!-- Pacman -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/laracmiranda/laracmiranda/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/laracmiranda/laracmiranda/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/laracmiranda/laracmiranda/output/pacman-contribution-graph.svg">
+</picture>
+
+---
+
+<div align="center">
+
+<p align="center">
+  <img src="assets/hearts.jpg" width="200px" height="100px" alt="Shy Cat" />
+</p>
+
   <img
     alt="GitHub Stats"
     height="200"
