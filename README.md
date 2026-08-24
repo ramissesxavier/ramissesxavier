@@ -67,7 +67,7 @@ sempre gostei de jogos e foi uma das motivações de me aproximar da tcnologia.
   <img
     align="left"
     alt="GitHub Stats"
-    width="170%"
+    width="48%"
     style="padding-right: 10px;"
     src="https://github-stats-extended.vercel.app/api?username=ramissesxavier&show_icons=true&include_all_commits=true&locale=pt-br&hide_border=true&bg_color=0d1117&title_color=ff6b6b&icon_color=ff6b6b&text_color=c9d1d9"
   />
